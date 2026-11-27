@@ -1,0 +1,15 @@
+{
+  "name": "otra-vida-construyendo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo web de compraventa de materiales de construcción reutilizados",
+  "type": "module",
+  "engines": {
+    "node": ">=22 <27"
+  },
+  "scripts": {
+    "build": "node src/build.js",
+    "dev": "node src/build.js && node src/serve.js",
+    "test": "node --test"
+  }
+}
